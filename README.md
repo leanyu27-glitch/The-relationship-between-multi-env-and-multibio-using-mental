@@ -1,0 +1,2 @@
+# The-relationship-between-multi-env-and-multibio-using-mental
+This script examines the relationship between multiple environmental variables and multiple biological variables using the Mantel test implemented in the vegan package. It computes distance matrices (e.g., Bray–Curtis for community data and Euclidean for environmental data) and assesses the correlation between them through permutation testing.
